@@ -8,6 +8,8 @@ productos.
 
 Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buhoc.com).
 
+📖 **Guía completa, instalación paso a paso y preguntas frecuentes:** [www.buhoc.com/buscar-reemplazar-base-datos-prestashop/](https://www.buhoc.com/buscar-reemplazar-base-datos-prestashop/)
+
 ## Qué hace
 
 - **Vista previa sin cambios:** lista cada tabla y columna donde aparece el texto,
@@ -73,6 +75,8 @@ correct lengths, so they don't break the way they do with a plain SQL
   untouched and listed.
 - Install the zip from [Releases](https://github.com/Buhoc/buhocdbreplace/releases),
   not GitHub's "Download ZIP".
+
+Full guide (in Spanish): https://www.buhoc.com/buscar-reemplazar-base-datos-prestashop/
 
 Requires PrestaShop 9.0+ (tested on 9.2.1) and PHP 8.1+. MIT licensed.
 
