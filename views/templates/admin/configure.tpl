@@ -1,5 +1,5 @@
 <div class="buhoc-admin">
-  <header class="bs-header"><img src="{$bdr.logo|escape:'htmlall':'UTF-8'}" alt="Buhoc"><div><span class="bs-eyebrow">{l s='BUHOC · DATABASE' mod='buhocdbreplace'}</span><h1>{l s='Search & replace in the database' mod='buhocdbreplace'}</h1></div><span class="bs-shop">{$bdr.shop|escape:'htmlall':'UTF-8'}</span></header>
+  <header class="bs-header"><img src="{$bdr.logo|escape:'htmlall':'UTF-8'}" alt="Buhoc"><div><span class="bs-eyebrow">{l s='BUHOC · DATABASE' mod='buhocdbreplace'} · v{$bdr.version|escape:'htmlall':'UTF-8'}</span><h1>{l s='Search & replace in the database' mod='buhocdbreplace'}</h1></div><span class="bs-shop">{$bdr.shop|escape:'htmlall':'UTF-8'}</span></header>
 
   {foreach $bdr.messages as $message}
     <div class="alert alert-{$message.type|escape:'htmlall':'UTF-8'}">{$message.text|escape:'htmlall':'UTF-8'}</div>
