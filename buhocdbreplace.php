@@ -31,7 +31,7 @@ class Buhocdbreplace extends Module
     {
         $this->name = 'buhocdbreplace';
         $this->tab = 'administration';
-        $this->version = '1.0.2';
+        $this->version = '1.0.3';
         $this->author = 'Buhoc';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -39,7 +39,7 @@ class Buhocdbreplace extends Module
 
         parent::__construct();
 
-        $this->displayName = $this->l('Buhoc DB Search & Replace');
+        $this->displayName = html_entity_decode($this->l('Buhoc DB Search & Replace'), ENT_QUOTES, 'UTF-8');
         $this->description = $this->l('Find and replace text across the whole database with a preview first. Safe with serialized data. Free module by Buhoc.');
     }
 
@@ -157,10 +157,31 @@ class Buhocdbreplace extends Module
                 'result' => $result,
                 'super_admin' => $superAdmin,
                 'prefix' => _DB_PREFIX_,
+                'pie' => $this->buhocFooter(),
             ],
         ]);
 
         return $this->display(__FILE__, 'views/templates/admin/configure.tpl');
+    }
+
+    /**
+     * Common Buhoc footer: link to buhoc.com and to the PDF guides in docs/.
+     */
+    private function buhocFooter(): array
+    {
+        $guides = [];
+        foreach (['es' => 'Guía (ES)', 'en' => 'Guide (EN)'] as $lang => $label) {
+            if (is_file(_PS_MODULE_DIR_ . $this->name . '/docs/readme_' . $lang . '.pdf')) {
+                $guides[] = ['label' => $label, 'url' => $this->_path . 'docs/readme_' . $lang . '.pdf'];
+            }
+        }
+
+        return [
+            'by' => $this->l('Developed by', 'configure'),
+            'name' => html_entity_decode($this->l('DB Search & Replace', 'configure'), ENT_QUOTES, 'UTF-8'),
+            'version' => $this->version,
+            'guides' => $guides,
+        ];
     }
 
     private function isSuperAdmin(): bool

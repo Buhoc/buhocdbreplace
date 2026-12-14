@@ -95,5 +95,5 @@
     </ul>
   </div>
 
-  <footer class="bs-footer">{l s='Developed by' mod='buhocdbreplace'} <strong>Buhoc</strong> · {l s='DB Search & Replace' mod='buhocdbreplace'} {$bdr.version|escape:'htmlall':'UTF-8'} · <a href="https://www.buhoc.com/" target="_blank" rel="noopener">buhoc.com</a></footer>
+  {include file="./pie-buhoc.tpl" buhoc_pie=$bdr.pie}
 </div>

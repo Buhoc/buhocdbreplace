@@ -8,6 +8,8 @@ productos.
 
 Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buhoc.com).
 
+📄 **Guía en PDF dentro del módulo** (español e inglés): `docs/readme_es.pdf` y `docs/readme_en.pdf`, enlazadas desde el pie de la configuración.
+
 📖 **Guía completa, instalación paso a paso y preguntas frecuentes:** [www.buhoc.com/buscar-reemplazar-base-datos-prestashop/](https://www.buhoc.com/buscar-reemplazar-base-datos-prestashop/)
 
 ## Qué hace
@@ -85,6 +87,8 @@ correct lengths, so they don't break the way they do with a plain SQL
   untouched and listed.
 - Install the zip from [Releases](https://github.com/Buhoc/buhocdbreplace/releases),
   not GitHub's "Download ZIP".
+
+PDF guide in English and Spanish inside the module (`docs/readme_en.pdf`), linked from the configuration footer.
 
 Full guide (in Spanish): https://www.buhoc.com/buscar-reemplazar-base-datos-prestashop/
 

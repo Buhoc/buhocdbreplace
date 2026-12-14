@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## 1.0.3
+
+- Guía de instalación y uso en PDF, en español e inglés, dentro del módulo (`docs/`) y enlazada desde el pie de la configuración.
+- Pie común de los módulos Buhoc, con enlace a buhoc.com en pestaña nueva.
+- Corregido: en inglés, el nombre del módulo salía como «DB Search &amp;amp; Replace».
+
 ## 1.0.2
 
 - La cabecera de la configuración muestra la versión del módulo, como en el resto de módulos Buhoc.
