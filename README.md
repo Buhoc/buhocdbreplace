@@ -12,6 +12,12 @@ Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buho
 
 📖 **Guía completa, instalación paso a paso y preguntas frecuentes:** [www.buhoc.com/buscar-reemplazar-base-datos-prestashop/](https://www.buhoc.com/buscar-reemplazar-base-datos-prestashop/)
 
+## Demostración en vídeo
+
+[![Vista previa de Buscar y reemplazar en PrestaShop 9](https://www.buhoc.com/wp-content/uploads/2026/12/miniatura-dbreplace.jpg)](https://www.buhoc.com/videos-prestashop/buscar-reemplazar-base-datos/)
+
+[Ver cómo detectar reemplazos indeseados en otras traducciones en 1 min 24 s](https://www.buhoc.com/videos-prestashop/buscar-reemplazar-base-datos/)
+
 ## Qué hace
 
 - **Vista previa sin cambios:** lista cada tabla y columna donde aparece el texto,
