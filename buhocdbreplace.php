@@ -31,7 +31,7 @@ class Buhocdbreplace extends Module
     {
         $this->name = 'buhocdbreplace';
         $this->tab = 'administration';
-        $this->version = '1.0.3';
+        $this->version = '1.0.4';
         $this->author = 'Buhoc';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -103,14 +103,19 @@ class Buhocdbreplace extends Module
         $result = null;
         $superAdmin = $this->isSuperAdmin();
 
-        if (Tools::isSubmit('submitBuhocdbreplacePreview') || Tools::isSubmit('submitBuhocdbreplaceRun')) {
+        $submitted = Tools::isSubmit('submitBuhocdbreplacePreview') || Tools::isSubmit('submitBuhocdbreplaceRun');
+        if (!$superAdmin) {
+            // The preview shows pieces of any table, API keys and password hashes included.
+            $messages[] = [
+                'type' => $submitted ? 'danger' : 'info',
+                'text' => $this->l('Only a SuperAdmin can search or replace: the preview shows content from the whole database, passwords and keys included.'),
+            ];
+        } elseif ($submitted) {
             $error = $this->validate($values);
             if ($error !== null) {
                 $messages[] = ['type' => 'danger', 'text' => $error];
             } elseif (Tools::isSubmit('submitBuhocdbreplaceRun')) {
-                if (!$superAdmin) {
-                    $messages[] = ['type' => 'danger', 'text' => $this->l('Only a SuperAdmin can run the replacement.')];
-                } elseif (!Tools::getValue('backup_done')) {
+                if (!Tools::getValue('backup_done')) {
                     $messages[] = ['type' => 'danger', 'text' => $this->l('Confirm that you have a backup of the database.')];
                     $preview = $this->scan($values);
                 } else {
@@ -188,7 +193,7 @@ class Buhocdbreplace extends Module
     {
         $employee = $this->context->employee;
 
-        return $employee && (int) $employee->id_profile === (int) _PS_ADMIN_PROFILE_;
+        return Validate::isLoadedObject($employee) && (int) $employee->id_profile === (int) _PS_ADMIN_PROFILE_;
     }
 
     /**

@@ -5,6 +5,7 @@
     <div class="alert alert-{$message.type|escape:'htmlall':'UTF-8'}">{$message.text|escape:'htmlall':'UTF-8'}</div>
   {/foreach}
 
+  {if $bdr.super_admin}
   <form method="post" action="{$bdr.action|escape:'htmlall':'UTF-8'}">
     <div class="bdr-card">
       <h2>{l s='What to replace' mod='buhocdbreplace'}</h2>
@@ -63,14 +64,10 @@
         </table>
 
         <div class="bdr-run">
-          {if $bdr.super_admin}
             <label><input type="checkbox" name="backup_done" value="1"> {l s='I have a recent backup of the database. The replacement cannot be undone.' mod='buhocdbreplace'}</label>
             <div class="bdr-actions">
               <button type="submit" name="submitBuhocdbreplaceRun" value="1" class="btn btn-danger" onclick="return confirm(this.dataset.confirm);" data-confirm="{l s='Replace the text in the database now?' mod='buhocdbreplace'}"><i class="material-icons">find_replace</i> {l s='Replace now' mod='buhocdbreplace'}</button>
             </div>
-          {else}
-            <div class="alert alert-info">{l s='Only a SuperAdmin can run the replacement.' mod='buhocdbreplace'}</div>
-          {/if}
         </div>
       </div>
     {/if}
@@ -84,6 +81,7 @@
       </div>
     {/if}
   </form>
+  {/if}
 
   <div class="bdr-card">
     <h2>{l s='How it works' mod='buhocdbreplace'}</h2>

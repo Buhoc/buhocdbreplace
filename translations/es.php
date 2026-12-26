@@ -8,11 +8,11 @@ $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_5d34788ba17fecedf7780828ee5
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_a350a0afae9a3d1235398d82d25c0cc1'] = 'Contiene objetos: se saltará.';
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_a09e9bf205e77e8723d0d435cc32d30c'] = 'Escribe el texto que quieres buscar.';
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_e9e08f74f378635b27389f005f916afa'] = 'Busca y reemplaza texto en toda la base de datos, con vista previa antes de cambiar nada. Seguro con datos serializados. Módulo gratuito de Buhoc.';
-$_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_11ebb0d6d913aaa0e468561e74535875'] = 'Solo un SuperAdmin puede ejecutar el reemplazo.';
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_947096ad83b6e680effcbbe500934498'] = 'Reemplazo hecho: %1$d filas cambiadas en %2$d columnas.';
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_24d9a990a2f920e16e9c9730a27f2571'] = 'Busca al menos 3 caracteres: los textos más cortos coinciden con demasiados valores.';
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_960abd4f746833b0c4fe6eff1eb48ffa'] = 'El texto buscado y el de reemplazo son iguales.';
 $_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_d10b22bdd27ac57868386364d6b3ae05'] = 'El texto no aparece en ninguna columna de texto.';
+$_MODULE['<{buhocdbreplace}prestashop>buhocdbreplace_778d00fac3e3188a6c8d4173bf78fa0c'] = 'Solo un SuperAdmin puede buscar o reemplazar: la vista previa enseña contenido de toda la base de datos, incluidas contraseñas y claves.';
 $_MODULE['<{buhocdbreplace}prestashop>configure_362f601ee983a13a8fce4bdcdcad8110'] = '%1$s apariciones en %2$s filas y %3$s columnas.';
 $_MODULE['<{buhocdbreplace}prestashop>configure_c810eaa3c667bdd93bd64e901012b79b'] = '%s serializadas';
 $_MODULE['<{buhocdbreplace}prestashop>configure_b0256faeaf9c67fc46851b565c4759ab'] = 'Después de reemplazar, se vacía la caché de PrestaShop y el cambio queda en los registros.';
@@ -27,7 +27,6 @@ $_MODULE['<{buhocdbreplace}prestashop>configure_9ffdb95250e26c7a6b468126ac7c75b0
 $_MODULE['<{buhocdbreplace}prestashop>configure_26323828c254764a653cf45e717fb2f4'] = 'Tengo una copia de seguridad reciente de la base de datos. El reemplazo no se puede deshacer.';
 $_MODULE['<{buhocdbreplace}prestashop>configure_badbf76c37ea4d7f674cccc3c2263f3d'] = 'Déjalo vacío para borrar el texto.';
 $_MODULE['<{buhocdbreplace}prestashop>configure_e205dbde286f9cb8388ec15bbbae45b8'] = 'Una por línea, con o sin el prefijo. Por defecto, registros y estadísticas.';
-$_MODULE['<{buhocdbreplace}prestashop>configure_11ebb0d6d913aaa0e468561e74535875'] = 'Solo un SuperAdmin puede ejecutar el reemplazo.';
 $_MODULE['<{buhocdbreplace}prestashop>configure_1c1b49acdff8ea2940e922162bb2c03b'] = 'Solo si otras aplicaciones comparten esta base de datos y quieres cambiarlas también.';
 $_MODULE['<{buhocdbreplace}prestashop>configure_31fde7b05ac8952dacf4af8a704074ec'] = 'Vista previa';
 $_MODULE['<{buhocdbreplace}prestashop>configure_d1758b80137e49cfaa774f2132e300c5'] = 'Reemplazar ahora';

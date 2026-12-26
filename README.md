@@ -31,8 +31,9 @@ Módulo gratuito y de código abierto (licencia MIT) de [Buhoc](https://www.buho
   lista.
 - Opción de buscar también en tablas **sin el prefijo** de PrestaShop, si otras
   aplicaciones comparten la base de datos.
-- **Protecciones:** solo un SuperAdmin puede ejecutar el reemplazo, y debe
-  confirmar que tiene una copia de seguridad. Cada ejecución queda en
+- **Protecciones:** solo un SuperAdmin puede buscar, ver la vista previa y
+  reemplazar, porque la vista previa enseña contenido de toda la base de datos.
+  Antes de reemplazar debe confirmar que tiene una copia de seguridad. Cada ejecución queda en
   **Parámetros avanzados → Registros**.
 - Al terminar, vacía la caché de PrestaShop.
 - Los valores serializados que contienen objetos y las tablas sin clave primaria
@@ -87,7 +88,8 @@ correct lengths, so they don't break the way they do with a plain SQL
 `REPLACE`. Typical uses are moving the shop to a new domain, switching from
 `http` to `https`, or fixing text repeated across many products.
 
-- Only a SuperAdmin can run it, after confirming a backup. Every run is logged.
+- Only a SuperAdmin can search, preview or replace, and must confirm a backup
+  before replacing. Every run is logged.
 - Log and statistics tables are skipped by default.
 - Serialized values holding objects, and tables without a primary key, are left
   untouched and listed.

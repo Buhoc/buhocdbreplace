@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.0.4
+
+- **Seguridad:** la búsqueda y su vista previa son ahora solo para SuperAdmin, como ya lo era el reemplazo. Antes, cualquier empleado con acceso al gestor de módulos podía buscar en toda la base de datos y ver fragmentos de cualquier tabla, incluidas claves de API y contraseñas cifradas. Afecta a todas las versiones anteriores: conviene actualizar.
+
 ## 1.0.3
 
 - Guía de instalación y uso en PDF, en español e inglés, dentro del módulo (`docs/`) y enlazada desde el pie de la configuración.
